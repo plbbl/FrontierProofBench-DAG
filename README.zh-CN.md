@@ -1,6 +1,6 @@
 # FrontierProofBench-DAG
 
-[English](README.md) · [31 道母题](core/targets.csv) · [数据结构](FORMAT.md) · [下载 Core](https://github.com/plbbl/FrontierProofBench-DAG/releases/tag/core-v1.0.0)
+[English](README.md) · [31 道母题](core/README.md) · [数据结构](FORMAT.md) · [下载 Core](https://github.com/plbbl/FrontierProofBench-DAG/releases/tag/core-v1.0.0)
 
 从一条 Lean 定理出发，沿证明依赖找到可以先做的小题，逐步回到原目标。Core 覆盖 [FrontierProofBench-54](https://github.com/plbbl/FrontierProofBench-54) 中的 31 道母题，共 **10,896 个独立声明、70,588 条依赖边**。
 
