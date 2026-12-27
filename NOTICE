@@ -1,0 +1,12 @@
+FrontierProofBench-DAG
+Original task selection, dependency graph packaging, practice tooling and documentation by plbbl.
+The distribution adapts Lean files by selecting declarations, removing proofs,
+substituting prerequisite interfaces, or supplying supporting lemmas.
+
+OpenAI math · https://github.com/openai/math
+Anthropic formal-math · https://github.com/anthropics/formal-math
+See notices/eth.txt, notices/isp.txt and notices/zeta23.txt for upstream attribution.
+LeventBridges · https://github.com/plbbl/FrontierProofBench-54
+Full also includes ValuedFieldTheory material. See notices/ValuedFieldTheory-LICENSE.txt.
+Source revisions or project digests are recorded per node. External Lean and
+Mathlib toolchains are installed separately under their respective licenses.

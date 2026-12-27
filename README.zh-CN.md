@@ -1,0 +1,50 @@
+# FrontierProofBench-DAG
+
+[English](README.md) · [31 道母题](core/targets.csv) · [数据结构](FORMAT.md) · [下载 Core](https://github.com/plbbl/FrontierProofBench-DAG/releases/tag/core-v1.0.0)
+
+从一条 Lean 定理出发，沿证明依赖找到可以先做的小题，逐步回到原目标。Core 覆盖 [FrontierProofBench-54](https://github.com/plbbl/FrontierProofBench-54) 中的 31 道母题，共 **10,896 个独立声明、70,588 条依赖边**。
+
+| 方向 | 母题 | 声明数 |
+| --- | --- | ---: |
+| ERH | G013–G030 | 10,295 |
+| ETH | G003、G012 | 146 |
+| Zeta23 | G032–G034、G036、G037、G039、G040 | 430 |
+| Bridges | G051–G054 | 25 |
+
+## 从 G012 开始
+
+需要 Python 3.11 或更新版本，用有仓库访问权限的账户登录 GitHub CLI。
+
+```sh
+git clone https://github.com/plbbl/FrontierProofBench-DAG.git
+cd FrontierProofBench-DAG
+python3 scripts/fetch.py core
+python3 dag.py verify
+python3 dag.py route G012
+python3 dag.py next G012
+python3 dag.py export G012 exercise
+```
+
+`route` 按先修顺序列出整条路线。`next` 列出可以立即开始的题。把最后一条命令中的 G012 换成其中一个节点编号，就能单独导出那道题。每完成一题，把节点编号单独写一行到 done.txt，再运行 `python3 dag.py next G012 --done done.txt`。
+
+用 elan 安装 Lean。进入导出的 G012 目录，运行以下命令，首次使用时需要下载依赖。
+
+```sh
+cd exercise
+lake exe cache get
+lake build +VariableBound.StepParity
+```
+
+在目标文件末尾把 `by sorry` 替换为证明。含占位符的题面编译通过只说明环境就绪。练习允许引用前置接口，正式判分需要回到原声明环境重放。
+
+## 选择路线
+
+G018 连同前置共 71 个节点。G030 的依赖覆盖 ERH 全部 10,295 个节点。Core 最长路径为 64 个节点。只把单题导出目录交给作答者。
+
+```sh
+python3 dag.py show G018
+python3 dag.py route G030 > route.txt
+python3 dag.py search insertWindow_eq
+```
+
+[来源与许可](NOTICE) · [校验值](core/SHA256SUMS)

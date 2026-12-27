@@ -1,0 +1,15 @@
+{
+  "split": "core",
+  "archives": [
+    {
+      "file": "Core.zip",
+      "sha256": "daeec4c4104c496eb65183c1052af1d7617afd4de7e10a59b6314c4521cfa307",
+      "size": 32830188,
+      "nodes": 10896
+    }
+  ],
+  "nodes": 10896,
+  "edges": 70588,
+  "declarations": 10896,
+  "depth": 64
+}
