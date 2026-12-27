@@ -27,3 +27,5 @@ Maintainers with the local FPB-DAG inputs can rebuild with `python3 scripts/buil
 Full adds OpenAI math snapshots d8a83e95f2 and 25d68c071b and the Anthropic ISP-Hilbert project. The FunctionFieldBSD-Tate practice environment includes the source bundle's compatibility changes and ValuedFieldTheory material. Run the build and audit scripts again with `--full` and `--split full`, respectively, after preparing Core.
 
 Full extension packs use XZ transport compression. The downloader checks the compressed file first, then decompresses to a ZIP and checks that ZIP before replacing a local copy. SHA256SUMS covers the downloads. The manifest records both hashes. Run `python3 scripts/compact.py` once after a fresh Full build to create the transport files.
+
+Run `python3 scripts/index_targets.py PATH_TO_FPB_DAG` to regenerate the Full target list and verify the union of the 128 routes.

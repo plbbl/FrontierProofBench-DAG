@@ -51,7 +51,7 @@ python3 dag.py search insertWindow_eq
 
 ## Full · 私有草稿
 
-Full 包含 Core，共 19 个包，按仓库、模块和声明名去重得到 **118,636 个独立声明**。保留不同源码版本后有 144,574 个节点、4,317,575 条依赖边。[分包清单](full/README.md) 列出每个包新增的节点。首发版本为 Core，下载 Full 草稿需要仓库写权限。
+Full 包含 Core，共 19 个包，按仓库、模块和声明名去重得到 **118,636 个独立声明**。保留不同源码版本后有 144,574 个节点、4,317,575 条依赖边。[128 个目标](full/targets.csv) 的先修路线覆盖全部节点。[分包清单](full/README.md) 列出每个包新增的节点。首发版本为 Core，下载 Full 草稿需要仓库写权限。
 
 ```sh
 python3 scripts/fetch.py full

@@ -1,6 +1,6 @@
 # Full v1.0.0
 
-[Manifest](manifest.json) · [Checksums](SHA256SUMS)
+[128 targets and route sizes](targets.csv) · [Manifest](manifest.json) · [Checksums](SHA256SUMS)
 
 Core is shared with the first release. Each additional pack stores only nodes newly introduced in manifest order. A task may depend on nodes from earlier packs. Across all versions, there are 118,636 declaration keys, 144,574 nodes and 4,317,575 prerequisite edges. Maximum depth is 110.
 
@@ -35,3 +35,13 @@ python3 dag.py --split full search Solution.not_ISP
 ```
 
 To inspect a result, copy its ID into the show, route or export command with the same split. Each record lists its source snapshot. The same name can have different dependencies in different versions.
+
+
+## Example route
+
+The 128 targets collectively reach every node in Full. Each row of targets.csv gives a node ID, declaration, number of reachable tasks including the goal, and source revision. Start with an invariant subspace problem from Anthropic.
+
+```sh
+python3 dag.py --split full route N-fb6bb54a66fa6845426d
+python3 dag.py --split full export N-fb6bb54a66fa6845426d isp-exercise
+```
