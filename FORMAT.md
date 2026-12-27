@@ -23,3 +23,5 @@ The declaration key is (repository, module, Lean name). A revision is a source c
 Run `python3 dag.py verify` to check archive digests, every referenced object, the target placeholder and its position, graph closure, acyclicity and totals. The tests cover the 31 benchmark aliases, their union, route ordering, exports and rejection of truncated archives.
 
 Maintainers with the local FPB-DAG inputs can rebuild with `python3 scripts/build.py PATH_TO_FPB_DAG` and independently compare the result with `python3 scripts/audit.py PATH_TO_FPB_DAG`. The local inputs contain private teacher files. Only student exercises and their required dependencies are distributed.
+
+Full adds OpenAI math snapshots d8a83e95f2 and 25d68c071b and the Anthropic ISP-Hilbert project. The FunctionFieldBSD-Tate practice environment includes the source bundle's compatibility changes and ValuedFieldTheory material. Run the build and audit scripts again with `--full` and `--split full`, respectively, after preparing Core.

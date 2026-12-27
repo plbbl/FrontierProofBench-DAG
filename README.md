@@ -49,3 +49,13 @@ python3 -m unittest discover -s tests
 G018 has 71 nodes in its prerequisite closure. G030 reaches every ERH node. The longest chain in Core contains 64 nodes. Keep the archive and progress file with the teacher. Share only the exported directory with a solver.
 
 [Sources and license](NOTICE) · [Core checksums](core/SHA256SUMS)
+
+## Full · private draft
+
+Full includes Core. The 19 packs contain **118,636 distinct declarations** across 144,574 versioned nodes and 4,317,575 dependency edges. See the [pack list](full/README.md). The first release is Core. Downloading the Full draft requires repository write access.
+
+```sh
+python3 scripts/fetch.py full
+python3 dag.py --split full verify
+python3 dag.py --split full search finite_tateShafarevich
+```

@@ -1,0 +1,123 @@
+{
+  "split": "full",
+  "archives": [
+    {
+      "file": "Core.zip",
+      "sha256": "daeec4c4104c496eb65183c1052af1d7617afd4de7e10a59b6314c4521cfa307",
+      "size": 32830188,
+      "nodes": 10896
+    },
+    {
+      "file": "Family384.zip",
+      "sha256": "b41a3dfa7e34a5ae8059ac0d8b04a39d924fd4a7ab4796af9fa997ca19acb835",
+      "size": 31299759,
+      "nodes": 10310
+    },
+    {
+      "file": "Padic-Logarithms.zip",
+      "sha256": "e3a35cf84c647bcdb4b7e466625c6572f23eae845f2b57731603427b4c1912cc",
+      "size": 7459538,
+      "nodes": 2058
+    },
+    {
+      "file": "Tensor-Six.zip",
+      "sha256": "0cfcb6fdb3c0a6441bd0a27894ef506ef4f19984ccbdbf884d6ba0d71b58f221",
+      "size": 26803185,
+      "nodes": 7474
+    },
+    {
+      "file": "OpenAI55-P1.zip",
+      "sha256": "4f2946472c02664b862d9afe0b3860086315fd082d3c3642946a50bee8f0a2dc",
+      "size": 1510790,
+      "nodes": 419
+    },
+    {
+      "file": "OpenAI55-P2.zip",
+      "sha256": "12be74e2dae775d0cadb8473d40db91ebe6c53d91d39d88ed2f84bfa8047f1c5",
+      "size": 2339819,
+      "nodes": 16
+    },
+    {
+      "file": "OpenAI55-P3.zip",
+      "sha256": "62b5328f9f1a93be028e9173b7b8d274d16e6aac2254878d04974bfda8d273d5",
+      "size": 13758476,
+      "nodes": 2745
+    },
+    {
+      "file": "OpenAI55-P4.zip",
+      "sha256": "7fc884579eead66bb73c4225e6e0d5b47b84018e7d855e868f66f3396a7c0e77",
+      "size": 46276450,
+      "nodes": 9543
+    },
+    {
+      "file": "OpenAI55-P5.zip",
+      "sha256": "d057a6ac04e812fd1fbaaeb8ce2a44f0b55b2bdc4ed32b696e8f8aeea7a3673b",
+      "size": 48035128,
+      "nodes": 11422
+    },
+    {
+      "file": "Tensor-GHZ.zip",
+      "sha256": "10e5f3279307332a37684d46b0eca1450abeee3b7fc8dde9c4e5b4baf06e2751",
+      "size": 3626209,
+      "nodes": 940
+    },
+    {
+      "file": "Tensor-Pairing.zip",
+      "sha256": "f0efe5a566ee4c8693370587505a3fa0de18ae7a90c5680df0492d88ab8d41ba",
+      "size": 3469611,
+      "nodes": 849
+    },
+    {
+      "file": "Tensor-Periods.zip",
+      "sha256": "3763eeaae8c0e1612946a118b67191465efcdc4dec87c761f7799c7e2ffb24a9",
+      "size": 2390487,
+      "nodes": 627
+    },
+    {
+      "file": "Tensor-Thermal.zip",
+      "sha256": "9a6229eceab8aedfc373cdb5c4066c85baac8f83d16989b9ea36da9b738ca619",
+      "size": 2229568,
+      "nodes": 533
+    },
+    {
+      "file": "Tensor-FunctionField.zip",
+      "sha256": "504f08808626d9a2fe2d0cb34e56b81a64d8391debab59b4608a12862f6bc1d2",
+      "size": 5793651,
+      "nodes": 1905
+    },
+    {
+      "file": "Tensor-HeckeWeil.zip",
+      "sha256": "7b6de84836b48de347a6866b78d56aecc3ebe3b1cf167ea467add64d960bdc7e",
+      "size": 3414616,
+      "nodes": 1057
+    },
+    {
+      "file": "Tensor-BSD.zip",
+      "sha256": "6e914075918d24eda4ad656d94c2e6d5b3703e9768bf5743c452b4b60786011a",
+      "size": 1787808,
+      "nodes": 435
+    },
+    {
+      "file": "ISP-Hilbert.zip",
+      "sha256": "590b684991b9b7169ab60d7ebb23b3f8c406c2d9ab7704d4a9380c7d69e5cb56",
+      "size": 475907,
+      "nodes": 207
+    },
+    {
+      "file": "FunctionFieldBSD-Tate.zip",
+      "sha256": "d7ff09c6eee5ec12e7f041114b8760170a8dce16f00a71fc4a6b77afcf76decd",
+      "size": 215839837,
+      "nodes": 34220
+    },
+    {
+      "file": "Sha-Finiteness.zip",
+      "sha256": "a731c3d7340c70413235ee633504dc765f74f2e27ed75c74e774467e65c72fee",
+      "size": 335562348,
+      "nodes": 48918
+    }
+  ],
+  "nodes": 144574,
+  "edges": 4317575,
+  "declarations": 118636,
+  "depth": 110
+}
