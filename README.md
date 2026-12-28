@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md) · [31 targets](core/README.md) · [Data format](FORMAT.md) · [Core release](https://github.com/plbbl/FrontierProofBench-DAG/releases/tag/core-v1.0.0)
 
-Follow the prerequisites of a Lean theorem, export one exercise at a time, and work back to the original goal. Core connects 31 targets from [FrontierProofBench-54](https://github.com/plbbl/FrontierProofBench-54) to **10,896 declarations** through **70,588 dependencies**.
+Follow the prerequisites of a Lean theorem, export one exercise at a time, and work back to the original goal. Core connects 31 targets (27 from [FrontierProofBench-50](https://github.com/plbbl/FrontierProofBench-50) and 4 historical Bridges targets) to **10,896 declarations** through **70,588 dependencies**.
 
 | Core track | Targets | Declarations |
 | --- | ---: | ---: |

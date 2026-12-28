@@ -16,7 +16,7 @@ The declaration key is (repository, module, Lean name). A revision is a source c
 
 - [OpenAI math](https://github.com/openai/math) including the [Core snapshot](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean)
 - [Anthropic formal-math](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b) including ETH and Zeta23
-- [Bridges modules](https://github.com/plbbl/FrontierProofBench-54/tree/main/upstream/bridges)
+- [Bridges modules](https://github.com/plbbl/FrontierProofBench-50/tree/v1.0.0/upstream/bridges)
 
 ## Validation
 
