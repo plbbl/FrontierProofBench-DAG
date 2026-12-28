@@ -11,6 +11,16 @@ Follow the prerequisites of a Lean theorem, export one exercise at a time, and w
 | Zeta23 | G032–G034, G036, G037, G039, G040 | 430 |
 | Bridges | G051–G054 | 25 |
 
+## How we turn proofs into exercises
+
+Take G030. Its route spans all **10,295 ERH declarations**, with **64 nodes** on the longest chain. An agent can start with one prerequisite lemma and work back to the theorem that uses it.
+
+1. **Trace dependencies.** At a fixed project revision, follow constant references in Lean proof terms, definition bodies and types.
+2. **Order the work.** Preserve the original references, group cyclic dependencies into strongly connected components and sort the resulting graph topologically.
+3. **Export an exercise.** Remove the target proof and preserve prerequisite interfaces. The solver sees only the exercise directory. Reference proofs stay separate.
+
+We designed these routes for experiments in curriculum learning, reinforcement learning and self-play. Use `route` to list dependencies, `next` to find ready exercises and `export` to prepare one. Final verification requires replaying the proof in the original project.
+
 ## Start with G012
 
 Use Python 3.11+ and GitHub CLI signed in to an account with repository access. No Python packages are required.
