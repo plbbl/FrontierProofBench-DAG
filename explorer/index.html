@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="description" content="Explore 200,554 Lean training tasks across 130 proof routes from OpenAI Math, Anthropic and the community."><meta property="og:image" content="https://plbbl.github.io/FrontierProofBench-DAG/explorer/cover-en.png"><title>FrontierProofBench · Full</title
+  ><link rel="stylesheet" href="style.css" />
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#"
+          ><svg
+            width="36"
+            height="36"
+            viewBox="0 0 40 40"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+          >
+            <path d="M4 32 20 5 36 32 4 32 28 19 12 19 20 32 28 19" />
+            <g fill="currentColor">
+              <circle cx="20" cy="5" r="2.5" />
+              <circle cx="4" cy="32" r="2.5" />
+              <circle cx="36" cy="32" r="2.5" />
+            </g></svg
+          >FrontierProofBench <small>FULL</small></a
+        >
+        <nav>
+          <a href="#coverage" data-zh="进度" data-en="Progress">Progress</a>
+          <a href="#learn" data-zh="训练" data-en="Training">Training</a
+          ><a href="#collection" data-zh="全部路线" data-en="All routes"
+            >All routes</a
+          ><a href="#atlas" data-zh="探索证明" data-en="Explorer">Explorer</a
+          ><a href="#reuse" data-zh="证明复用" data-en="Overlap">Overlap</a
+          ><a href="#bench">Bench-50</a><a href="#train">Core</a><a href="https://github.com/plbbl/FrontierProofBench-DAG">GitHub ↗</a>
+        </nav>
+        <button id="lang">中文</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="art" id="heroArt">
+          <div id="universe">
+            <canvas id="orbit" aria-label="Full route map"></canvas
+            ><canvas id="highlight" aria-hidden="true"></canvas
+            ><canvas id="flow" aria-hidden="true"></canvas>
+            <div id="orbitHint"></div>
+          </div>
+          <div id="pair" hidden>
+            <canvas id="skybg" aria-hidden="true"></canvas
+            ><canvas id="sky" aria-hidden="true"></canvas>
+            <div class="tag high">
+              01 &nbsp;
+              <span data-zh="椭圆曲线黎曼假设" data-en="Elliptic curve RH"
+                >Elliptic curve RH</span
+              ><small>53,478</small>
+            </div>
+            <div class="tag low">
+              02 &nbsp;
+              <span data-zh="单值群独立性" data-en="Monodromy independence"
+                >Monodromy independence</span
+              ><small>42,672</small>
+            </div>
+            <a href="#reuse" class="key"
+              ><i></i> 40,170
+              <span
+                data-zh="共享节点 · 示意图"
+                data-en="shared nodes · illustration"
+                >shared nodes · illustration</span
+              >
+              ↘</a
+            >
+          </div>
+          <div class="switch">
+            <button
+              id="allview"
+              class="on"
+              data-zh="全部路线"
+              data-en="All routes"
+            >
+              All routes</button
+            ><button id="pairview" data-zh="双路线示意" data-en="Two proofs">
+              Two proofs
+            </button>
+          </div>
+        </div>
+        <div class="wrap intro">
+          <div class="label">
+            <i></i> LEAN 4 &nbsp; / &nbsp; TOWARD RECURSIVE SELF-IMPROVEMENT
+          </div>
+          <h1
+            data-zh="让 AI 从发现中&lt;br&gt;&lt;em&gt;持续进化。&lt;/em&gt;"
+            data-en="AI discoveries fuel&lt;br&gt;&lt;em&gt;the next generation.&lt;/em&gt;"
+          >
+            AI discoveries fuel<br /><em>the next generation.</em>
+          </h1>
+          <p
+            data-zh="OpenAI 和 Anthropic 的数学发现之深、涌现之快，连顶尖数学家也难以逐一消化。&lt;strong&gt;我展示了 Agent 如何在人类读懂整篇证明之前就从中学习。我开源了 FrontierProofBench Full，沿真实证明依赖拆出 200,554 道题，每道题都是一个可运行的 Lean 训练环境。&lt;/strong&gt;"
+            data-en="Even leading mathematicians struggle to keep up with the depth and pace of discovery at OpenAI and Anthropic.&lt;strong&gt;Here I show how agents can learn from proofs before humans fully understand them. I’ve open-sourced FrontierProofBench Full, with 200,554 connected tasks, each a runnable Lean training environment.&lt;/strong&gt;"
+          >
+            Even leading mathematicians struggle to keep up with the depth and
+            pace of discovery at OpenAI and Anthropic.<strong
+              >Here I show how agents can learn from proofs before humans fully
+              understand them. I’ve open-sourced FrontierProofBench Full, with
+              200,554 connected tasks, each a runnable Lean training
+              environment.</strong
+            >
+          </p>
+          <p
+            class="gains"
+            data-zh="在早期训练和测试中，我看到了令人难以置信的提升。"
+            data-en="In early training and testing, I saw incredible gains in mathematical reasoning."
+          >
+            In early training and testing, I saw incredible gains in
+            mathematical reasoning.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#collection"
+              ><span data-zh="探索开源 Full" data-en="Explore Full"
+                >Explore Full</span
+              >
+              ↘</a
+            ><a href="#learn"
+              ><span
+                data-zh="看 Agent 怎么学 →"
+                data-en="See how agents learn →"
+                >See how agents learn →</span
+              ></a
+            >
+          </div>
+          <div id="coming-soon">
+            <div class="upcoming">
+              <b>COMING SOON</b
+              ><span
+                data-zh="训练数据与模型权重"
+                data-en="Training data &amp; model weights"
+                >Training data & model weights</span
+              >
+            </div>
+            <div
+              class="promise"
+              data-zh="我会持续把 OpenAI、Anthropic 和社区的数学成果做成 Agent 训练沙箱，陆续开源训练数据和模型权重。"
+              data-en="I’ll keep turning mathematical advances from OpenAI, Anthropic and the community into training sandboxes for agents, and open-source the training data and model weights as I go."
+            >
+              I’ll keep turning mathematical advances from OpenAI, Anthropic and
+              the community into training sandboxes for agents, and open-source
+              the training data and model weights as I go.
+            </div>
+            <a
+              class="trackLink"
+              href="#coverage"
+              data-zh="查看沙箱进度 →"
+              data-en="Track sandbox progress →"
+              >Track sandbox progress →</a
+            >
+          </div>
+        </div>
+      </section>
+      <div class="wrap stats">
+        <div>
+          200,554<small
+            data-zh="Lean 训练环境 · 保留版本"
+            data-en="Versioned Lean environments"
+            >Versioned Lean environments</small
+          >
+        </div>
+        <div>
+          5,038,879<small data-zh="前置依赖" data-en="Prerequisite edges"
+            >Prerequisite edges</small
+          >
+        </div>
+        <div>
+          130<small data-zh="目标定理与引理" data-en="Target theorems & lemmas"
+            >Target theorems & lemmas</small
+          >
+        </div>
+        <div>
+          298<small
+            data-zh="最长依赖链节点数"
+            data-en="Nodes on the longest chain"
+            >Nodes on the longest chain</small
+          >
+        </div>
+      </div>
+      <section class="wrap" id="coverage">
+        <div class="label"><i></i> FULL &nbsp; / &nbsp; SANDBOX PROGRESS</div>
+        <h2 data-zh="从前沿成果到训练沙箱" data-en="From discovery to sandbox">
+          From discovery to sandbox
+        </h2>
+        <div id="sources"></div>
+        <div id="sourceLine"></div>
+        <div id="meter" aria-hidden="true"></div>
+        <div id="coverageTools">
+          <div id="statuses"></div>
+          <input type="search" id="coverageQuery" />
+        </div>
+        <div id="ledger">
+          <div id="candidates"></div>
+          <div id="candidate" aria-live="polite"></div>
+        </div>
+        <div id="coverageFoot"></div>
+      </section>
+      <section class="wrap vision" id="vision">
+        <div class="label">THE IDEA &nbsp; / &nbsp; RSI</div>
+        <h2
+          data-zh="今天的发现，&lt;br&gt;明天的起点。"
+          data-en="Today’s discovery.&lt;br&gt;Tomorrow’s first lesson."
+        >
+          Today’s discovery.<br />Tomorrow’s first lesson.
+        </h2>
+        <p
+          data-zh="人类数学就是这样生长的。一位数学家毕生的心血，可能只是下一代人证明里的第一行。想象一个 Agent 证明了一条新引理。Lean 在原工程中验过证明，Agent 就能用它去攻克昨天卡住的定理。把证明藏起来，这条引理又成了下一轮的训练题。"
+          data-en="A theorem that took one mathematician a lifetime to prove can be the first line of someone else’s proof. Imagine an agent discovers a lemma. Once Lean checks the proof in the original project, the agent can use it to tackle a theorem that defeated it yesterday. Hide the proof, and that same discovery becomes a training task for the next round."
+        >
+          A theorem that took one mathematician a lifetime to prove can be the
+          first line of someone else’s proof. Imagine an agent discovers a
+          lemma. Once Lean checks the proof in the original project, the agent
+          can use it to tackle a theorem that defeated it yesterday. Hide the
+          proof, and that same discovery becomes a training task for the next
+          round.
+        </p>
+        <div class="cycle">
+          <div>
+            <small>01 &nbsp; →</small>
+            <h3 data-zh="拆开原证" data-en="Trace">Trace</h3>
+            <p
+              data-zh="从终点追到每一条必要前置。"
+              data-en="Trace a theorem to the steps it needs."
+            >
+              Trace a theorem to the steps it needs.
+            </p>
+          </div>
+          <div>
+            <small>02 &nbsp; →</small>
+            <h3 data-zh="逐题训练" data-en="Train">Train</h3>
+            <p
+              data-zh="让 Agent 试错，读反馈，再证明。"
+              data-en="Try a proof, read Lean’s feedback, try again."
+            >
+              Try a proof, read Lean’s feedback, try again.
+            </p>
+          </div>
+          <div>
+            <small>03 &nbsp; →</small>
+            <h3 data-zh="回到原工程" data-en="Verify">Verify</h3>
+            <p
+              data-zh="换入新证，重编并核对真实引用。"
+              data-en="Rebuild with the new proof and check what it uses."
+            >
+              Rebuild with the new proof and check what it uses.
+            </p>
+          </div>
+          <div>
+            <small>04 &nbsp; ↺</small>
+            <h3 data-zh="产生下一轮" data-en="Teach again">Teach again</h3>
+            <p
+              data-zh="把新引理变成可复用的知识和新题。"
+              data-en="Turn verified lemmas into tools and tasks for the next agent."
+            >
+              Turn verified lemmas into tools and tasks for the next agent.
+            </p>
+          </div>
+        </div>
+        <p
+          class="hypothesis"
+          data-zh="我正在探索持续的递归自我改进（RSI）。让 Agent 从自己的发现中学习，用学到的能力做出下一次发现，再把它交给下一轮训练。"
+          data-en="My goal is sustained recursive self-improvement (RSI). Agents learn from their discoveries, use what they learn to break new ground, and turn those advances into the next round of training."
+        >
+          My goal is sustained recursive self-improvement (RSI). Agents learn
+          from their discoveries, use what they learn to break new ground, and
+          turn those advances into the next round of training.
+        </p>
+      </section>
+      <section id="learn" class="wrap block">
+        <div class="label">
+          00 &nbsp; / &nbsp; TRAINING ENVIRONMENT &nbsp; · &nbsp; G012
+        </div>
+        <h2
+          data-zh="从一条引理，走完一整条证明。"
+          data-en="How does an agent learn a proof?"
+        >
+          How does an agent learn a proof?
+        </h2>
+        <p
+          data-zh="拿 Anthropic 的 G012 来试。Agent 每次拿到一个带缺口的 Lean 工程，里面有当前目标、可用前置和固定的工具链。写下证明，运行 Lean，读报错，再试。一个结论验收通过后，依赖它的题只要其他前置也齐了，就能接着做。"
+          data-en="Try G012 from Anthropic. The agent gets a Lean project with one proof to fill in, its prerequisites and a pinned toolchain. It writes a proof, runs Lean and revises it using compiler feedback. Once a proof is verified, the agent can use it in any task whose other prerequisites are ready."
+        >
+          Try G012 from Anthropic. The agent gets a Lean project with one proof
+          to fill in, its prerequisites and a pinned toolchain. It writes a
+          proof, runs Lean and revises it using compiler feedback. Once a proof
+          is verified, the agent can use it in any task whose other
+          prerequisites are ready.
+        </p>
+        <div id="walkbox">
+          <div id="pathhead"></div>
+          <div id="steps"></div>
+          <div class="walkbody">
+            <div>
+              <div id="tasktitle"></div>
+              <pre id="hole"></pre>
+              <code id="takeout"></code>
+            </div>
+            <div id="progress"></div>
+          </div>
+          <div id="walkbuttons"></div>
+        </div>
+        <p
+          class="note"
+          data-zh="这是根据真实依赖生成的进度演示。点击下一步模拟通过，不会运行 Lean 或记录成绩。实际训练需替换占位符，并在原工程检查类型、公理和引用。"
+          data-en="This walkthrough simulates acceptance along real dependencies. It does not run Lean or record a score. For training, replace the placeholder and check the proof’s type, axioms and references in the original project."
+        >
+          This walkthrough simulates acceptance along real dependencies. It does
+          not run Lean or record a score. For training, replace the placeholder
+          and check the proof’s type, axioms and references in the original
+          project.
+        </p>
+      </section>
+      <section id="collection" class="wrap block">
+        <div class="label">
+          01 &nbsp; / &nbsp; FULL &nbsp; · &nbsp; <span id="snap"></span>
+        </div>
+        <h2
+          data-zh="从任意一个定理，看见它和谁相连。"
+          data-en="Start anywhere. See what connects."
+        >
+          Start anywhere. See what connects.
+        </h2>
+        <p id="story"></p>
+        <div class="tabrow" id="filters"></div>
+        <div id="directory">
+          <div>
+            <input id="filtertext" aria-label="Filter routes" />
+            <div id="roster"></div>
+          </div>
+          <div id="routecard"></div>
+        </div>
+        <details id="sources">
+          <summary
+            data-zh="来源覆盖与其他已整理的项目"
+            data-en="Source coverage and additional collections"
+          >
+            Source coverage and additional collections
+          </summary>
+          <div id="sourcesBody"></div>
+        </details>
+      </section>
+      <section id="atlas" class="wrap block">
+        <div class="label">02 &nbsp; / &nbsp; PROOF EXPLORER</div>
+        <h2
+          data-zh="沿着证明，找到第一步。"
+          data-en="Follow a proof back to its first step."
+        >
+          Follow a proof back to its first step.
+        </h2>
+        <p
+          data-zh="选一个目标，或搜索全图中的声明。点开一个节点，查看它的前置和用途。"
+          data-en="Pick a goal or search all declarations. Select any node to see its direct prerequisites and where it is used on this route."
+        >
+          Pick a goal or search all declarations. Select any node to see its
+          direct prerequisites and where it is used on this route.
+        </p>
+        <div
+          id="loading"
+          role="status"
+          data-zh="正在读取本地图数据 · Loading graph…"
+          data-en="Loading the route…"
+        >
+          Loading the route…
+        </div>
+        <div id="panel" hidden>
+          <div class="pick">
+            <select id="goals" aria-label="Target"></select>
+            <div class="find">
+              <input
+                id="search"
+                type="search"
+                autocomplete="off"
+                aria-label="Search"
+              />
+              <div id="hits" hidden></div>
+            </div>
+          </div>
+          <div class="bar">
+            <div id="meta"></div>
+            <div class="controls">
+              <button id="return" data-zh="← 返回" data-en="← Back">
+                ← Back</button
+              ><button id="start" data-zh="第一步" data-en="First task">
+                First task</button
+              ><button id="end" data-zh="终点" data-en="Goal">Goal</button>
+            </div>
+          </div>
+          <div id="brief" class="cap"></div>
+          <div id="map"></div>
+          <div id="graph"></div>
+          <div id="info"></div>
+        </div>
+      </section>
+      <section class="wrap block" id="reuse">
+        <div class="label">03 &nbsp; / &nbsp; SHARED PREREQUISITES</div>
+        <h2
+          data-zh="下一条证明，还剩多少？"
+          data-en="How much of the next proof is already done?"
+        >
+          How much of the next proof is already done?
+        </h2>
+        <p
+          data-zh="假设 Agent
+          已经重建了第一条路线上的所有节点。选另一个目标，看看在相同前提下，哪些任务可以复用。"
+          data-en="Imagine an agent has rebuilt every node on the first route. Choose a second goal to see which tasks it could reuse under the same assumptions."
+        >
+          Imagine an agent has rebuilt every node on the first route. Choose a
+          second goal to see which tasks it could reuse under the same
+          assumptions.
+        </p>
+        <div id="compare" hidden>
+          <div class="pick">
+            <select id="first" aria-label="First goal"></select
+            ><select id="second" aria-label="Second goal"></select>
+          </div>
+          <div id="bars"></div>
+        </div>
+        <p
+          class="note"
+          data-zh="交集按同版本节点 ID 计算。复用新证明时，仍需放回原工程验收。"
+          data-en="Intersection uses exact node IDs, including the snapshot. Reusing a new proof still requires verification in the original project."
+        >
+          Intersection uses exact node IDs, including the snapshot. Reusing a
+          new proof still requires verification in the original project.
+        </p>
+      </section>
+      <section id="bench" class="wrap block">
+        <div class="label">04 &nbsp; / &nbsp; FRONTIERPROOFBENCH-50</div>
+        <h2
+          data-zh="走到证明顶端，前沿模型能做出几题？"
+          data-en="What happens when the agent faces the theorem?"
+        >
+          What happens when the agent faces the theorem?
+        </h2>
+        <p
+          data-zh="我从研究级证明中选出 50
+          道高难度题，单独测试前沿模型。每题两次机会。点击题号可以看原题，其中
+          27 道还能沿 Core 的真实依赖一路拆回基础引理。"
+          data-en="I selected 50 challenging Lean problems for a separate evaluation. Each model gets two attempts per problem. Choose a square to inspect the original task and, where available, follow its Core route."
+        >
+          I selected 50 challenging Lean problems for a separate evaluation.
+          Each model gets two attempts per problem. Choose a square to inspect
+          the original task and, where available, follow its Core route.
+        </p>
+        <div class="benchgrid">
+          <div>
+            <div id="score"></div>
+            <div id="tiles"></div>
+            <div class="note" id="legend"></div>
+          </div>
+          <div id="problem"></div>
+        </div>
+        <div class="actions">
+          <a
+            class="primary"
+            href="https://github.com/plbbl/FrontierProofBench-50"
+            target="_blank"
+            >Bench-50 ↗</a
+          ><a
+            href="https://github.com/plbbl/FrontierProofBench-50/tree/main/results"
+            target="_blank"
+            data-zh="完整榜单 ↗"
+            data-en="Leaderboard ↗"
+            >Leaderboard ↗</a
+          >
+        </div>
+      </section>
+      <section id="train" class="wrap block">
+        <div class="label">05 &nbsp; / &nbsp; CORE &nbsp; → &nbsp; FULL</div>
+        <h2
+          data-zh="把一道评测题，展开成一条学习路线。"
+          data-en="From one benchmark problem to a training route."
+        >
+          From one benchmark problem to a training route.
+        </h2>
+        <p
+          data-zh="Core 是我的首个公开版本。27 道榜单原题和 4 道历史 Bridges 题都已接入
+          Full。打开 G030，看一道评测题背后的上万步依赖。也可以从 G012
+          开始，走完它的 15 个节点。"
+          data-en="Core was my first release. It connects 27 benchmark goals and four historical Bridges goals. Full keeps every Core node. Pick G030 to see the prerequisites of a single benchmark problem, or start with G012 and follow all 15 steps."
+        >
+          Core was my first release. It connects 27 benchmark goals and four
+          historical Bridges goals. Full keeps every Core node. Pick G030 to see
+          the prerequisites of a single benchmark problem, or start with G012
+          and follow all 15 steps.
+        </p>
+        <p id="corestat"></p>
+        <div id="coreline"></div>
+        <div class="actions" id="coreactions"></div>
+        <details class="extra">
+          <summary
+            data-zh="辅助练习 · 灵感来自 Riemann-8K"
+            data-en="Optional practice · Inspired by Riemann-8K"
+          >
+            Optional practice · Inspired by Riemann-8K
+          </summary>
+          <p
+            data-zh="受 Riemann-8K
+            启发，我把部分节点做成几种练习形式。它们共用原题，在统计中只算一次。决定整张图学习顺序的是
+            Lean 声明之间的实际依赖。"
+            data-en="Inspired by Riemann-8K, I adapted a subset of existing nodes into several exercise formats. These variants share their parent declaration. The graph itself is built from Lean dependencies."
+          >
+            Inspired by Riemann-8K, I adapted a subset of existing nodes into
+            several exercise formats. These variants share their parent
+            declaration. The graph itself is built from Lean dependencies.
+          </p>
+          <a href="https://arxiv.org/abs/2612.32252" target="_blank"
+            >Riemann-8K ↗</a
+          >
+          <div class="lab">
+            <div id="types"></div>
+            <div class="lesson">
+              <div class="label">
+                26,046
+                <span
+                  data-zh="道练习，来自 14,103 个节点"
+                  data-en="EXERCISES ON 14,103 NODES"
+                  >EXERCISES ON 14,103 NODES</span
+                >
+              </div>
+              <h3 id="kind"></h3>
+              <p id="desc"></p>
+              <code id="sample"></code
+              ><button
+                id="view"
+                data-zh="查看对应节点 ↗"
+                data-en="View this node ↗"
+              >
+                View this node ↗
+              </button>
+            </div>
+          </div>
+        </details>
+        <p
+          class="note"
+          data-zh="任务规模不代表独立解题成绩。按仓库、模块和声明名去重后共 174,616
+          个声明。Full 包含 Core、两条新增 OpenAI Math 路线及四个历史 Bridges
+          目标。"
+          data-en="Counts measure tasks, not independent solutions. 174,616 distinct repository / module / name keys. Full includes Core, two new OpenAI Math routes and four historical Bridges goals."
+        >
+          Counts measure tasks, not independent solutions. 174,616 distinct
+          repository / module / name keys. Full includes Core, two new OpenAI
+          Math routes and four historical Bridges goals.
+        </p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <strong>FrontierProofBench · Full</strong
+      ><a href="../full/targets.csv">CSV ↗</a><a href="https://github.com/plbbl/FrontierProofBench-DAG/releases/download/full-v1.1.0/FrontierProofBench-Full-v1.1.0.zip" data-en="Download Full ↓" data-zh="下载 Full ↓">Download Full ↓</a><a href="../NOTICE">Sources ↗</a
+      ><a href="../README.zh-CN.md" id="readme">README ↗</a
+      ><a href="#" data-zh="回顶部 ↑" data-en="Top ↑">Top ↑</a>
+    </footer>
+    <script src="catalog.js"></script>
+    <script src="art.js"></script>
+    <script src="index-data.js"></script>
+    <script src="route.js"></script>
+    <script src="constellation.js"></script>
+    <script src="fast.js"></script>
+    <script src="walk.js"></script>
+    <script src="learn.js"></script>
+    <script src="upstream.js"></script>
+    <script src="coverage.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

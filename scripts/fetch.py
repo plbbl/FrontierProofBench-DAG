@@ -1,6 +1,6 @@
-"""Fetch immutable packs from the private GitHub repository, verifying each before installation."""
+"""Fetch immutable packs from GitHub releases, verifying each before installation."""
 
-import lzma, shutil
+import lzma, shutil, zipfile
 import argparse, hashlib, json, subprocess, tempfile
 from pathlib import Path
 
@@ -19,6 +19,33 @@ def main():
     parser.add_argument("--data", type=Path, default=ROOT / "data")
     args = parser.parse_args()
     args.data.mkdir(exist_ok=True, parents=True)
+    if args.split == "full":
+        import install
+        import sys
+
+        manifest = json.loads((ROOT / "full/manifest.json").read_text())
+        missing = []
+        for part in manifest["archives"]:
+            name = part.get("transport", part["file"])
+            checksum = part.get("compressed_sha256", part["sha256"])
+            if not (args.data / name).exists() or digest(args.data / name) != checksum:
+                missing.append((name, checksum))
+        if missing:
+            bundle = "FrontierProofBench-Full-v1.1.0"
+            with tempfile.TemporaryDirectory(dir=args.data) as tmp:
+                subprocess.run(["gh", "release", "download", "full-v1.1.0",
+                                "-R", REPO, "-p", bundle + ".zip", "-D", tmp], check=True)
+                with zipfile.ZipFile(Path(tmp) / (bundle + ".zip")) as z:
+                    for name, checksum in missing:
+                        path = Path(tmp) / name
+                        with z.open(bundle + "/data/" + name) as src, path.open("wb") as out:
+                            shutil.copyfileobj(src, out, 1048576)
+                        if digest(path) != checksum:
+                            raise SystemExit("SHA-256 mismatch: " + name)
+                        path.replace(args.data / name)
+        sys.argv = [sys.argv[0], "--data", str(args.data)]
+        install.main()
+        return
     releases = json.loads(
         subprocess.check_output(["gh", "api", f"repos/{REPO}/releases?per_page=100"])
     )

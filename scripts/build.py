@@ -9,6 +9,7 @@ if not __debug__:
 args = argparse.ArgumentParser()
 args.add_argument("source", type=Path)
 args.add_argument("--full", action="store_true")
+args.add_argument("--extension", action="store_true")
 src = args.parse_args().source
 dest = root / "data"
 dest.mkdir(exist_ok=True)
@@ -251,7 +252,13 @@ def summary(split, archives, allnodes):
     return meta
 
 
-if not args.parse_args().full:
+if args.parse_args().extension:
+    label = "F387-Monodromy-EllipticRH"
+    pack = Pack(label)
+    nodes(pack, label + "-Nodes", {})
+    assert len(pack.nodes) == 55980
+    pack.close()
+elif not args.parse_args().full:
     pack = Pack("Core")
     groups(pack)
     nodes(pack, "ERH-Nodes", {})
@@ -286,6 +293,7 @@ else:
             "ISP-Hilbert",
             "FunctionFieldBSD-Tate",
             "Sha-Finiteness",
+            "F387-Monodromy-EllipticRH",
         ]
     ):
         pack = Pack(label)

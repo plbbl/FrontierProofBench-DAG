@@ -1,0 +1,31 @@
+{
+  "nodes": 200554,
+  "declarations": 174616,
+  "edges": 5038879,
+  "depth": 298,
+  "tracks": {
+    "ETH": 146,
+    "Zeta23": 430,
+    "Bridges": 25,
+    "ERH": 10295,
+    "Family384": 10310,
+    "Padic-Logarithms": 2058,
+    "Tensor-Six": 7474,
+    "OpenAI55-P1": 419,
+    "OpenAI55-P2": 16,
+    "OpenAI55-P3": 2745,
+    "OpenAI55-P4": 9543,
+    "OpenAI55-P5": 11422,
+    "Tensor-GHZ": 940,
+    "Tensor-Pairing": 849,
+    "Tensor-Periods": 627,
+    "Tensor-Thermal": 533,
+    "Tensor-FunctionField": 1905,
+    "Tensor-HeckeWeil": 1057,
+    "Tensor-BSD": 435,
+    "ISP-Hilbert": 207,
+    "FunctionFieldBSD-Tate": 34220,
+    "Sha-Finiteness": 48918,
+    "F387-Monodromy-EllipticRH": 55980
+  }
+}

@@ -10,3 +10,14 @@ LeventBridges · https://github.com/plbbl/FrontierProofBench-50/tree/v1.0.0/upst
 Full also includes ValuedFieldTheory material. See notices/ValuedFieldTheory-LICENSE.txt.
 Source revisions or project digests are recorded per node. External Lean and
 Mathlib toolchains are installed separately under their respective licenses.
+
+Full v1.1.0 adds openai/math snapshot 0364b3e06d (F387).
+See https://github.com/openai/math/tree/0364b3e06d/lean and LICENSE.
+FrontierProofBench also adapts student tasks into hints, repair examples,
+partial proofs and bridge exercises. Practice inputs include machine-generated
+attempts. They are examples for training and can contain intentional errors.
+
+The optional exercise variants were inspired by Riemann-8K
+https://arxiv.org/abs/2612.32252
+The benchmark view adapts the FrontierProofBench-50 results table by plbbl
+at commit 686367dac1bc0f2db5bab0f8c1ea482e379a921e (Apache-2.0).

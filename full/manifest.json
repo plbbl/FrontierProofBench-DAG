@@ -168,10 +168,19 @@
       "transport": "Sha-Finiteness.store.zip.xz",
       "compressed_sha256": "a809f1fedcc1b64aa2466b6c8e2f359ce2e46aabe23d505d5605f9496b48e6ea",
       "compressed_bytes": 41765240
+    },
+    {
+      "file": "F387-Monodromy-EllipticRH.store.zip",
+      "size": 1177154792,
+      "sha256": "30e3a7bc1a73b4d56112e7b11277b17e6e5131ad3dec2d9ed8b81ad7b002d5de",
+      "nodes": 55980,
+      "transport": "F387-Monodromy-EllipticRH.store.zip.xz",
+      "compressed_sha256": "8b0500e1a1db5e0763d08e6482b3c4716fed72a68099ec686786e469ae468bf8",
+      "compressed_bytes": 54878076
     }
   ],
-  "nodes": 144574,
-  "edges": 4317575,
-  "declarations": 118636,
-  "depth": 110
+  "nodes": 200554,
+  "edges": 5038879,
+  "declarations": 174616,
+  "depth": 298
 }

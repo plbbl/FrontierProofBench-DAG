@@ -1,0 +1,177 @@
+{
+  "split": "full",
+  "archives": [
+    {
+      "file": "Core.zip",
+      "sha256": "daeec4c4104c496eb65183c1052af1d7617afd4de7e10a59b6314c4521cfa307",
+      "size": 32830188,
+      "nodes": 10896
+    },
+    {
+      "file": "Family384.store.zip",
+      "size": 82855664,
+      "sha256": "04b56661e5aa98f8e56d104aeabfb9b9bc556be24e3057a19afe400a804ee316",
+      "nodes": 10310,
+      "transport": "Family384.store.zip.xz",
+      "compressed_sha256": "c3ac942285c463e7d905021d51600132d731aa93f2d76cecdf89ec8269e46fc9",
+      "compressed_bytes": 5713420
+    },
+    {
+      "file": "Padic-Logarithms.store.zip",
+      "size": 19822129,
+      "sha256": "ee0a067990793517ce95ddf372e86b5e6c78620091ba8d76872129ade5006565",
+      "nodes": 2058,
+      "transport": "Padic-Logarithms.store.zip.xz",
+      "compressed_sha256": "fd5a1528d2c39306faeab8d4682af52a7d58f15085ac2f53d1d4d807cb9625e4",
+      "compressed_bytes": 1063420
+    },
+    {
+      "file": "Tensor-Six.store.zip",
+      "size": 71947590,
+      "sha256": "aea6ea3207a98b180ae0071df0a47dcb732e7029c86359c6f073dc6bedbfbe1b",
+      "nodes": 7474,
+      "transport": "Tensor-Six.store.zip.xz",
+      "compressed_sha256": "1c2f2b53b39d57c0844a548d209c71d048d8240ffbcdf229ebad855d8e9b93fa",
+      "compressed_bytes": 4615656
+    },
+    {
+      "file": "OpenAI55-P1.store.zip",
+      "size": 3862953,
+      "sha256": "47827dcef0dbbc72834de4669ccd6ae59c6f2ea4bf517ca9eeb419dd85e69ca9",
+      "nodes": 419,
+      "transport": "OpenAI55-P1.store.zip.xz",
+      "compressed_sha256": "70cb64a1b9b178226b395934ca5f05b1b78cc679cecf2e1c02bfb5674900e434",
+      "compressed_bytes": 197372
+    },
+    {
+      "file": "OpenAI55-P2.store.zip",
+      "size": 7012530,
+      "sha256": "fabcc5ab6106df77306e25b5fa1d9293c98c6fefd0bec010bcc54647af1e0f26",
+      "nodes": 16,
+      "transport": "OpenAI55-P2.store.zip.xz",
+      "compressed_sha256": "9da0f81a7f16550e19328eeac469fda418f951d5632e9ae1a523533048b7a938",
+      "compressed_bytes": 1168888
+    },
+    {
+      "file": "OpenAI55-P3.store.zip",
+      "size": 37316328,
+      "sha256": "5a4d6c63ed2bc5fbc051955c91e7cdb9751f8b5d5f1f3f931728ca8afb063100",
+      "nodes": 2745,
+      "transport": "OpenAI55-P3.store.zip.xz",
+      "compressed_sha256": "a89078ea6d4245d71e0b321bdbe4d885371c3765b89ce523e82119032acf7070",
+      "compressed_bytes": 2653148
+    },
+    {
+      "file": "OpenAI55-P4.store.zip",
+      "size": 129356238,
+      "sha256": "a9dc3858edfe5d169c27a0f853c06593c99b49eaf715746c4bebaab01f1b286e",
+      "nodes": 9543,
+      "transport": "OpenAI55-P4.store.zip.xz",
+      "compressed_sha256": "9e1d21acf79b0456de46d32669fdb671393c7bd84907ad2efd15b4094c0a2d21",
+      "compressed_bytes": 5929656
+    },
+    {
+      "file": "OpenAI55-P5.store.zip",
+      "size": 126499608,
+      "sha256": "0530349696bc5eb38f02e94be58c0948ae381774fc7f8a7d01cb08482b554862",
+      "nodes": 11422,
+      "transport": "OpenAI55-P5.store.zip.xz",
+      "compressed_sha256": "984eb303708e84c4a8906b51fd1550a88f0ee51f658650e87273139ed98c3d92",
+      "compressed_bytes": 8436284
+    },
+    {
+      "file": "Tensor-GHZ.store.zip",
+      "size": 9302205,
+      "sha256": "dd64749e2a5e7758166b05ee89f03aeb5bed57abe174a74c2c7525c163ecbb16",
+      "nodes": 940,
+      "transport": "Tensor-GHZ.store.zip.xz",
+      "compressed_sha256": "dd393ea1ff058bafb3beab7f5d4877836604489c58ced7c028ce92808849a319",
+      "compressed_bytes": 388688
+    },
+    {
+      "file": "Tensor-Pairing.store.zip",
+      "size": 9202687,
+      "sha256": "9137f868b3cbe5c84825d485f7da5b1ee08ae505d0fc93342f3f3cdc331bf3d4",
+      "nodes": 849,
+      "transport": "Tensor-Pairing.store.zip.xz",
+      "compressed_sha256": "9e14c12b14b8630451e1fb937e42f1ff504c79571f916c7f3479beaf483ee132",
+      "compressed_bytes": 380360
+    },
+    {
+      "file": "Tensor-Periods.store.zip",
+      "size": 6055293,
+      "sha256": "1349c6cfe9d0dccd17a30c0d119499b8bc1bf1c15694616b0b78982b3a3828ec",
+      "nodes": 627,
+      "transport": "Tensor-Periods.store.zip.xz",
+      "compressed_sha256": "bc99c3bdcf7e90b1c3b8eabf8e54308b07c1521beb075db4dba154b0dccb3934",
+      "compressed_bytes": 373840
+    },
+    {
+      "file": "Tensor-Thermal.store.zip",
+      "size": 5699909,
+      "sha256": "c535a0f41c611ebe45d4ee89037582f0d36d40697cb58261ba87d2b189d35a0c",
+      "nodes": 533,
+      "transport": "Tensor-Thermal.store.zip.xz",
+      "compressed_sha256": "292cacc0fcc1aa6822491201eccbeeb7038e883adf8f17aed0bd6c9acd3f676d",
+      "compressed_bytes": 344128
+    },
+    {
+      "file": "Tensor-FunctionField.store.zip",
+      "size": 15963699,
+      "sha256": "448740c4a6c4c01fba83d9cb421392fcac6fda29e5aa9f91f3d64566131dabfb",
+      "nodes": 1905,
+      "transport": "Tensor-FunctionField.store.zip.xz",
+      "compressed_sha256": "d08d52e602f379db3ed0f7b296f47b33d5263b849b15b951db9b808e5613d8c3",
+      "compressed_bytes": 662616
+    },
+    {
+      "file": "Tensor-HeckeWeil.store.zip",
+      "size": 9832223,
+      "sha256": "3bced351ce69296c0a52b791c9c5465754e72c153e56fcbfb466472aaa16b0df",
+      "nodes": 1057,
+      "transport": "Tensor-HeckeWeil.store.zip.xz",
+      "compressed_sha256": "215ffccc6b95467756d7a1e177a91ac8c1c273b3caec1e10cab4281caae82bda",
+      "compressed_bytes": 492808
+    },
+    {
+      "file": "Tensor-BSD.store.zip",
+      "size": 4220055,
+      "sha256": "3038f7d019c1770f81f43077ad9670cc1faa31e3e163bd19c81ccfd81c0e5a79",
+      "nodes": 435,
+      "transport": "Tensor-BSD.store.zip.xz",
+      "compressed_sha256": "7d301049d6d7cdf4cd2a758bb040d1b3ed60b89ad028edab036d3afc4ef5868e",
+      "compressed_bytes": 193004
+    },
+    {
+      "file": "ISP-Hilbert.store.zip",
+      "size": 1775225,
+      "sha256": "e06eb1522a833e798365f52c81eef9795caae8a9eebad152e72c2c2021011c07",
+      "nodes": 207,
+      "transport": "ISP-Hilbert.store.zip.xz",
+      "compressed_sha256": "45915b6a8834b1ca17787d00ed5e819b1d93576efda482e7776c58b05bdd0ead",
+      "compressed_bytes": 60036
+    },
+    {
+      "file": "FunctionFieldBSD-Tate.store.zip",
+      "size": 569269326,
+      "sha256": "51a0c4696abf3ce1295d966415891412d8e1e1298bd6cd69b4ebb372875cd189",
+      "nodes": 34220,
+      "transport": "FunctionFieldBSD-Tate.store.zip.xz",
+      "compressed_sha256": "9afbc86ddbeb42915afa3d27ec7b2c001a1afa28d489f678f0395feee0e57a4e",
+      "compressed_bytes": 34228368
+    },
+    {
+      "file": "Sha-Finiteness.store.zip",
+      "size": 826177104,
+      "sha256": "5480ef0385a75fe293f9e29a7210e5cfbdc67c8e42365221ad05a4fedc061d9d",
+      "nodes": 48918,
+      "transport": "Sha-Finiteness.store.zip.xz",
+      "compressed_sha256": "a809f1fedcc1b64aa2466b6c8e2f359ce2e46aabe23d505d5605f9496b48e6ea",
+      "compressed_bytes": 41765240
+    }
+  ],
+  "nodes": 144574,
+  "edges": 4317575,
+  "declarations": 118636,
+  "depth": 110
+}

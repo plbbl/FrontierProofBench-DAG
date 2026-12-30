@@ -22,6 +22,11 @@ for part in json.loads((root / "full/manifest.json").read_text())["archives"]:
                 by_uid[a["uid"]] = n
             if a.get("roots"):
                 goals[n] = a["roots"][0]
+            if a["track"] == "F387-Monodromy-EllipticRH" and a["source_id"] in {
+                "967260",
+                "968108",
+            }:
+                goals[n] = a["track"]
             if a["track"] in (
                 "ISP-Hilbert",
                 "Sha-Finiteness",

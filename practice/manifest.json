@@ -1,0 +1,13 @@
+{
+  "exercises": 26046,
+  "nodes": 14103,
+  "types": {
+    "whole": 14103,
+    "hinted": 4645,
+    "repair": 2568,
+    "continuation": 2820,
+    "bridge": 1910
+  },
+  "source_sha256": "7ad3216ef38217a90520e966850df9bcc6543094b824ae8cd8bd32e099a0a751",
+  "sha256": "ccccc2fbf06d457d5faa5dc39781eebc496363fa18023eccf4d9b909cf8395af"
+}
