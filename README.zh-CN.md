@@ -6,13 +6,13 @@
 
 OpenAI 和 Anthropic 的数学发现之深、涌现之快，连顶尖数学家也难以逐一消化。
 
-**我展示了 Agent 如何在人类读懂整篇证明之前就从中学习。我开源了 FrontierProofBench Full，沿真实证明依赖拆出 200,554 道题，每道题都是一个可运行的 Lean 训练环境。**
+**人类还在研读整篇证明时，Agent 已经可以沿着引理一步步学下去。开源项目 FrontierProofBench Full 沿真实证明依赖拆出 200,554 道题，每道题都是一个可运行的 Lean 训练环境。**
 
-**在早期训练和测试中，我看到了令人难以置信的提升。**
+**早期训练与测试中，模型的数学推理能力取得了令人难以置信的提升。**
 
 ## COMING SOON · 训练数据与模型权重
 
-我会持续把 OpenAI、Anthropic 和社区的数学成果做成 Agent 训练沙箱，陆续开源训练数据和模型权重。
+FrontierProofBench 将持续把 OpenAI、Anthropic 和社区的数学成果转化为 Agent 训练沙箱，并陆续开源训练数据和模型权重。
 
 [查看沙箱进度](https://plbbl.github.io/FrontierProofBench-DAG/explorer/?zh#coverage) · 检索 [OpenAI Math 主结果](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/formalization.yaml)、[Anthropic 项目](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b)与社区路线。
 
@@ -22,7 +22,7 @@ OpenAI 和 Anthropic 的数学发现之深、涌现之快，连顶尖数学家�
 
 人类数学就是这样生长的。一位数学家毕生的心血，可能只是下一代人证明里的第一行。想象一个 Agent 证明了一条新引理。Lean 在原工程中验过证明，Agent 就能用它去攻克昨天卡住的定理。把证明藏起来，这条引理又成了下一轮的训练题。
 
-我正在探索持续的递归自我改进（RSI）。让 Agent 从自己的发现中学习，用学到的能力做出下一次发现，再把它交给下一轮训练。
+FrontierProofBench 探索的是持续的递归自我改进（RSI）。Agent 从自己的发现中学习，借此做出新的发现，再把这些成果带入下一轮训练。
 
 打开「训练」，可以走完 G012 的 15 步。前两条整除引理解锁 `dvd_term`，后者又支撑 `cutoff_one`。网页模拟通过进度，真实训练和验收在导出的 Lean 工程里进行。
 

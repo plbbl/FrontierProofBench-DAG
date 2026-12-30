@@ -1,8 +1,8 @@
 # Optional practice / 辅助练习
 
-Inspired by [Riemann-8K](https://arxiv.org/abs/2612.32252), I adapted a subset of the dependency graph into several exercise formats.
+Inspired by [Riemann-8K](https://arxiv.org/abs/2612.32252), Full offers several exercise formats for selected nodes in the dependency graph.
 
-受 Riemann-8K 启发，我把部分已有题目拆成几类练习。图的前置关系来自 Lean 源工程，练习变式不增加节点或依赖边。
+受 Riemann-8K 启发，部分已有题目提供多种练习形式。图的前置关系来自 Lean 源工程，练习变式不增加节点或依赖边。
 
 26,046 exercises on 14,103 existing Full nodes. The [manifest](manifest.json) pins both input and output. To browse all IDs, decompress exercises.jsonl.gz. Each JSON line links an exercise ID to its exact versioned node. From the project root, after installing Full, try one of the following.
 

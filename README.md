@@ -6,23 +6,23 @@
 
 Even leading mathematicians struggle to keep up with the depth and pace of discovery at OpenAI and Anthropic.
 
-**Here I show how agents can learn from proofs before humans fully understand them. I’ve open-sourced FrontierProofBench Full, with 200,554 connected tasks, each a runnable Lean training environment.**
+**Agents can learn from a proof one lemma at a time, even before humans grasp it in full. FrontierProofBench Full is an open-source collection of 200,554 runnable Lean training environments linked by proof dependencies.**
 
-**In early training and testing, I saw incredible gains in mathematical reasoning.**
+**Early training and testing revealed remarkable gains in the model’s mathematical reasoning.**
 
 ## COMING SOON · Training data & model weights
 
-I’ll keep turning mathematical advances from OpenAI, Anthropic and the community into training sandboxes for agents, and open-source the training data and model weights as I go.
+FrontierProofBench will continue turning mathematical advances from OpenAI, Anthropic and the community into training sandboxes for agents. Training data and model weights will be released openly in stages.
 
 [Track sandbox progress](https://plbbl.github.io/FrontierProofBench-DAG/explorer/#coverage) · Search the [OpenAI Math main results](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/formalization.yaml), [Anthropic projects](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b) and community routes.
 
-Tracing a single elliptic curve theorem back to my chosen library boundary yields **53,478 tasks**. An agent can start with the first lemma, revise its proof using Lean’s feedback and carry verified results forward.
+Tracing a single elliptic curve theorem back to the project’s library boundary yields **53,478 tasks**. An agent can start with the first lemma, revise its proof using Lean’s feedback and carry verified results forward.
 
 ## Today’s discovery. Tomorrow’s first lesson.
 
 A theorem that took one mathematician a lifetime to prove can be the first line of someone else’s proof. Imagine an agent discovers a lemma. Once Lean checks the proof in the original project, the agent can use it to tackle a theorem that defeated it yesterday. Hide the proof, and that same discovery becomes a training task for the next round.
 
-My goal is sustained recursive self-improvement (RSI). Agents learn from their discoveries, use what they learn to break new ground, and turn those advances into the next round of training.
+FrontierProofBench explores sustained recursive self-improvement (RSI). Agents learn from their discoveries, use what they learn to break new ground, and turn those advances into the next round of training.
 
 Open **Training** in the explorer to walk all 15 tasks of G012. Two divisibility lemmas unlock `dvd_term`, which later contributes to `cutoff_one`. The walkthrough simulates proof acceptance. Run the exported projects to train and verify a real agent.
 
@@ -51,7 +51,7 @@ Across Full, 154,174 versioned nodes occur on at least two routes. Overlap count
 | Historical Bridges | 4 | 25 | 25 | 23 |
 | **Full** | **130** | **174,616** | **200,554** | **5,038,879** |
 
-I count distinct repository, module and declaration name triples. The longest chain spans **298 nodes**. The 130 routes together reach every node. Each project retains its source snapshot and toolchain.
+Each distinct combination of repository, module and declaration name counts once. The longest chain spans **298 nodes**. The 130 routes together reach every node. Each project retains its source snapshot and toolchain.
 
 ## Try a 15-node proof
 
@@ -84,4 +84,4 @@ Give the solver only the exported directory. Replace the final `by sorry` with a
 - **Benchmark** · [FrontierProofBench-50](https://github.com/plbbl/FrontierProofBench-50) preserves the evaluation protocol and results. Full includes all 31 [Core](core/README.md) goals, with 27 from the current benchmark and four historical Bridges goals.
 - **Reproducibility** · [Packs](full/README.md) · [Checks](full/CHECKS.md) · [Format and builds](FORMAT.md) · [Sources and licenses](NOTICE)
 
-An independent FrontierProofBench project. I credit the upstream authors for their mathematics. FrontierProofBench selects the tasks, assembles the graph and supplies the practice tools.
+An independent FrontierProofBench project. Credit for the mathematics goes to the upstream authors. FrontierProofBench selects the tasks, assembles the graph and supplies the practice tools.

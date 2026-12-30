@@ -95,24 +95,20 @@
             AI discoveries fuel<br /><em>the next generation.</em>
           </h1>
           <p
-            data-zh="OpenAI 和 Anthropic 的数学发现之深、涌现之快，连顶尖数学家也难以逐一消化。&lt;strong&gt;我展示了 Agent 如何在人类读懂整篇证明之前就从中学习。我开源了 FrontierProofBench Full，沿真实证明依赖拆出 200,554 道题，每道题都是一个可运行的 Lean 训练环境。&lt;/strong&gt;"
-            data-en="Even leading mathematicians struggle to keep up with the depth and pace of discovery at OpenAI and Anthropic.&lt;strong&gt;Here I show how agents can learn from proofs before humans fully understand them. I’ve open-sourced FrontierProofBench Full, with 200,554 connected tasks, each a runnable Lean training environment.&lt;/strong&gt;"
+            data-zh="OpenAI 和 Anthropic 的数学发现之深、涌现之快，连顶尖数学家也难以逐一消化。&lt;strong&gt;人类还在研读整篇证明时，Agent 已经可以沿着引理一步步学下去。开源项目 FrontierProofBench Full 沿真实证明依赖拆出 200,554 道题，每道题都是一个可运行的 Lean 训练环境。&lt;/strong&gt;"
+            data-en="Even leading mathematicians struggle to keep up with the depth and pace of discovery at OpenAI and Anthropic.&lt;strong&gt;Agents can learn from a proof one lemma at a time, even before humans grasp it in full. FrontierProofBench Full is an open-source collection of 200,554 runnable Lean training environments linked by proof dependencies.&lt;/strong&gt;"
           >
             Even leading mathematicians struggle to keep up with the depth and
             pace of discovery at OpenAI and Anthropic.<strong
-              >Here I show how agents can learn from proofs before humans fully
-              understand them. I’ve open-sourced FrontierProofBench Full, with
-              200,554 connected tasks, each a runnable Lean training
-              environment.</strong
+              >Agents can learn from a proof one lemma at a time, even before humans grasp it in full. FrontierProofBench Full is an open-source collection of 200,554 runnable Lean training environments linked by proof dependencies.</strong
             >
           </p>
           <p
             class="gains"
-            data-zh="在早期训练和测试中，我看到了令人难以置信的提升。"
-            data-en="In early training and testing, I saw incredible gains in mathematical reasoning."
+            data-zh="早期训练与测试中，模型的数学推理能力取得了令人难以置信的提升。"
+            data-en="Early training and testing revealed remarkable gains in the model’s mathematical reasoning."
           >
-            In early training and testing, I saw incredible gains in
-            mathematical reasoning.
+            Early training and testing revealed remarkable gains in the model’s mathematical reasoning.
           </p>
           <div class="actions">
             <a class="primary" href="#collection"
@@ -139,12 +135,10 @@
             </div>
             <div
               class="promise"
-              data-zh="我会持续把 OpenAI、Anthropic 和社区的数学成果做成 Agent 训练沙箱，陆续开源训练数据和模型权重。"
-              data-en="I’ll keep turning mathematical advances from OpenAI, Anthropic and the community into training sandboxes for agents, and open-source the training data and model weights as I go."
+              data-zh="FrontierProofBench 将持续把 OpenAI、Anthropic 和社区的数学成果转化为 Agent 训练沙箱，并陆续开源训练数据和模型权重。"
+              data-en="FrontierProofBench will continue turning mathematical advances from OpenAI, Anthropic and the community into training sandboxes for agents. Training data and model weights will be released openly in stages."
             >
-              I’ll keep turning mathematical advances from OpenAI, Anthropic and
-              the community into training sandboxes for agents, and open-source
-              the training data and model weights as I go.
+              FrontierProofBench will continue turning mathematical advances from OpenAI, Anthropic and the community into training sandboxes for agents. Training data and model weights will be released openly in stages.
             </div>
             <a
               class="trackLink"
@@ -263,10 +257,10 @@
         </div>
         <p
           class="hypothesis"
-          data-zh="我正在探索持续的递归自我改进（RSI）。让 Agent 从自己的发现中学习，用学到的能力做出下一次发现，再把它交给下一轮训练。"
-          data-en="My goal is sustained recursive self-improvement (RSI). Agents learn from their discoveries, use what they learn to break new ground, and turn those advances into the next round of training."
+          data-zh="FrontierProofBench 探索的是持续的递归自我改进（RSI）。Agent 从自己的发现中学习，借此做出新的发现，再把这些成果带入下一轮训练。"
+          data-en="FrontierProofBench explores sustained recursive self-improvement (RSI). Agents learn from their discoveries, use what they learn to break new ground, and turn those advances into the next round of training."
         >
-          My goal is sustained recursive self-improvement (RSI). Agents learn
+          FrontierProofBench explores sustained recursive self-improvement (RSI). Agents learn
           from their discoveries, use what they learn to break new ground, and
           turn those advances into the next round of training.
         </p>
@@ -438,12 +432,12 @@
           What happens when the agent faces the theorem?
         </h2>
         <p
-          data-zh="我从研究级证明中选出 50
+          data-zh="Bench-50 从研究级证明中选出 50
           道高难度题，单独测试前沿模型。每题两次机会。点击题号可以看原题，其中
           27 道还能沿 Core 的真实依赖一路拆回基础引理。"
-          data-en="I selected 50 challenging Lean problems for a separate evaluation. Each model gets two attempts per problem. Choose a square to inspect the original task and, where available, follow its Core route."
+          data-en="Bench-50 evaluates frontier models on 50 challenging Lean problems. Each model gets two attempts per problem. Choose a square to inspect the original task and, where available, follow its Core route."
         >
-          I selected 50 challenging Lean problems for a separate evaluation.
+          Bench-50 evaluates frontier models on 50 challenging Lean problems.
           Each model gets two attempts per problem. Choose a square to inspect
           the original task and, where available, follow its Core route.
         </p>
@@ -479,12 +473,12 @@
           From one benchmark problem to a training route.
         </h2>
         <p
-          data-zh="Core 是我的首个公开版本。27 道榜单原题和 4 道历史 Bridges 题都已接入
+          data-zh="Core 是 FrontierProofBench DAG 的首个公开版本。27 道榜单原题和 4 道历史 Bridges 题都已接入
           Full。打开 G030，看一道评测题背后的上万步依赖。也可以从 G012
           开始，走完它的 15 个节点。"
-          data-en="Core was my first release. It connects 27 benchmark goals and four historical Bridges goals. Full keeps every Core node. Pick G030 to see the prerequisites of a single benchmark problem, or start with G012 and follow all 15 steps."
+          data-en="Core was the first public release of FrontierProofBench DAG. It connects 27 benchmark goals and four historical Bridges goals. Full keeps every Core node. Pick G030 to see the prerequisites of a single benchmark problem, or start with G012 and follow all 15 steps."
         >
-          Core was my first release. It connects 27 benchmark goals and four
+          Core was the first public release of FrontierProofBench DAG. It connects 27 benchmark goals and four
           historical Bridges goals. Full keeps every Core node. Pick G030 to see
           the prerequisites of a single benchmark problem, or start with G012
           and follow all 15 steps.
@@ -501,12 +495,11 @@
           </summary>
           <p
             data-zh="受 Riemann-8K
-            启发，我把部分节点做成几种练习形式。它们共用原题，在统计中只算一次。决定整张图学习顺序的是
+            启发，部分节点提供多种练习形式。它们共用原题，在统计中只算一次。决定整张图学习顺序的是
             Lean 声明之间的实际依赖。"
-            data-en="Inspired by Riemann-8K, I adapted a subset of existing nodes into several exercise formats. These variants share their parent declaration. The graph itself is built from Lean dependencies."
+            data-en="Inspired by Riemann-8K, Full offers several exercise formats for selected nodes. These variants share their parent declaration. The graph itself is built from Lean dependencies."
           >
-            Inspired by Riemann-8K, I adapted a subset of existing nodes into
-            several exercise formats. These variants share their parent
+            Inspired by Riemann-8K, Full offers several exercise formats for selected nodes. These variants share their parent
             declaration. The graph itself is built from Lean dependencies.
           </p>
           <a href="https://arxiv.org/abs/2612.32252" target="_blank"
