@@ -939,17 +939,17 @@ button.on,
   outline-offset: 1px;
 }
 .extra,
-#sources {
+#sourceNotes {
   margin-top: 34px;
   border-top: 1px solid var(--line);
   padding-top: 18px;
 }
 .extra summary,
-#sources summary {
+#sourceNotes summary {
   font-size: 16px;
   margin-bottom: 14px;
 }
-#sources p {
+#sourceNotes p {
   font-size: 14px;
 }
 #pair .key {
